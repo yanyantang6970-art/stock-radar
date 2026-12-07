@@ -1,65 +1,65 @@
 {
-  "updated_at": "2026-12-07 09:17:32",
+  "updated_at": "2026-12-07 09:33:45",
   "stocks": {
     "sz000426": {
       "name": "兴业银锡",
       "position": 5000,
       "role": "4000核心 + 1000机动",
-      "price": 21.3,
-      "change_pct": 3.9024390243902474,
-      "open": 0.0,
-      "high": 0.0,
-      "low": 0.0
+      "price": 21.18,
+      "change_pct": 3.3170731707317063,
+      "open": 21.49,
+      "high": 21.54,
+      "low": 21.1
     },
     "sh603993": {
       "name": "洛阳钼业",
       "position": 6600,
       "role": "观察仓",
-      "price": 12.25,
-      "change_pct": 0.0,
-      "open": 0.0,
-      "high": 0.0,
-      "low": 0.0
+      "price": 12.36,
+      "change_pct": 0.8979591836734647,
+      "open": 12.35,
+      "high": 12.41,
+      "low": 12.29
     },
     "sh601600": {
       "name": "中国铝业",
       "position": 10300,
       "role": "观察仓",
-      "price": 7.59,
-      "change_pct": 0.0,
-      "open": 0.0,
-      "high": 0.0,
-      "low": 0.0
+      "price": 7.62,
+      "change_pct": 0.3952569169960507,
+      "open": 7.59,
+      "high": 7.65,
+      "low": 7.57
     },
     "sz002202": {
       "name": "金风科技",
       "position": 1000,
       "role": "500观察 + 500机动",
-      "price": 13.4,
-      "change_pct": 2.6033690658499222,
-      "open": 0.0,
-      "high": 0.0,
-      "low": 0.0
+      "price": 13.28,
+      "change_pct": 1.6845329249617063,
+      "open": 13.28,
+      "high": 13.6,
+      "low": 13.22
     },
     "sh600598": {
       "name": "北大荒",
       "position": 1400,
       "role": "农业个股",
-      "price": 12.86,
-      "change_pct": -0.23273855702095528,
-      "open": 0.0,
-      "high": 0.0,
-      "low": 0.0
+      "price": 13.01,
+      "change_pct": 0.9309542280837798,
+      "open": 12.87,
+      "high": 13.05,
+      "low": 12.86
     },
     "sz159587": {
       "name": "粮食ETF",
       "position": 10500,
       "role": "农业Beta",
-      "price": 1.016,
-      "change_pct": -0.0983284169124769,
-      "open": 0.0,
-      "high": 0.0,
-      "low": 0.0
+      "price": 1.021,
+      "change_pct": 0.3933136676499512,
+      "open": 1.008,
+      "high": 1.024,
+      "low": 1.008
     },
     "hk01378": {
       "name": "中国宏桥",
