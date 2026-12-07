@@ -1,19 +1,19 @@
 {
-  "update_time": "2026-12-07 12:45:02",
-  "source_updated_at": "2026-12-07 12:44:51",
+  "update_time": "2026-12-07 13:55:01",
+  "source_updated_at": "2026-12-07 13:54:36",
   "stocks": {
     "sz000426": {
       "name": "兴业银锡",
-      "price": 21.04,
-      "score": 86,
-      "signal": "T_SELL",
+      "price": 20.6,
+      "score": 71,
+      "signal": "HOLD",
       "drivers": [
         "白银周期",
         "锡资源",
         "贵金属周期"
       ],
       "reasons": [
-        "短线强势",
+        "震荡",
         "silver周期支持",
         "gold周期支持",
         "核心仓"
@@ -22,7 +22,7 @@
     },
     "sh603993": {
       "name": "洛阳钼业",
-      "price": 12.28,
+      "price": 12.14,
       "score": 62,
       "signal": "HOLD",
       "drivers": [
@@ -38,7 +38,7 @@
     },
     "sh601600": {
       "name": "中国铝业",
-      "price": 7.67,
+      "price": 7.63,
       "score": 66,
       "signal": "HOLD",
       "drivers": [
@@ -53,22 +53,22 @@
     },
     "sz002202": {
       "name": "金风科技",
-      "price": 12.95,
-      "score": 50,
-      "signal": "HOLD",
+      "price": 12.76,
+      "score": 35,
+      "signal": "T_BUY",
       "drivers": [
         "风电",
         "绿色能源",
         "商业航天主题"
       ],
       "reasons": [
-        "震荡"
+        "短线回调"
       ],
       "role": "500观察 + 500机动"
     },
     "sh600598": {
       "name": "北大荒",
-      "price": 12.96,
+      "price": 13.0,
       "score": 50,
       "signal": "HOLD",
       "drivers": [
@@ -97,7 +97,7 @@
     },
     "hk01378": {
       "name": "中国宏桥",
-      "price": 17.02,
+      "price": 17.05,
       "score": 79,
       "signal": "HOLD",
       "drivers": [
