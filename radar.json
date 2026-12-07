@@ -1,65 +1,65 @@
 {
-  "updated_at": "2026-12-07 09:03:41",
+  "updated_at": "2026-12-07 09:14:31",
   "stocks": {
     "sz000426": {
       "name": "兴业银锡",
       "position": 5000,
       "role": "4000核心 + 1000机动",
       "price": 20.5,
-      "change_pct": -8.400357462019656,
-      "open": 22.55,
-      "high": 22.55,
-      "low": 20.23
+      "change_pct": 0.0,
+      "open": 0.0,
+      "high": 0.0,
+      "low": 0.0
     },
     "sh603993": {
       "name": "洛阳钼业",
       "position": 6600,
       "role": "观察仓",
       "price": 12.25,
-      "change_pct": -3.543307086614168,
-      "open": 12.85,
-      "high": 12.85,
-      "low": 12.1
+      "change_pct": 0.0,
+      "open": 0.0,
+      "high": 0.0,
+      "low": 0.0
     },
     "sh601600": {
       "name": "中国铝业",
       "position": 10300,
       "role": "观察仓",
       "price": 7.59,
-      "change_pct": -3.065134099616861,
-      "open": 7.85,
-      "high": 7.85,
-      "low": 7.58
+      "change_pct": 0.0,
+      "open": 0.0,
+      "high": 0.0,
+      "low": 0.0
     },
     "sz002202": {
       "name": "金风科技",
       "position": 1000,
       "role": "500观察 + 500机动",
       "price": 13.06,
-      "change_pct": -4.041146216017626,
-      "open": 13.69,
-      "high": 13.75,
-      "low": 13.06
+      "change_pct": 0.0,
+      "open": 0.0,
+      "high": 0.0,
+      "low": 0.0
     },
     "sh600598": {
       "name": "北大荒",
       "position": 1400,
       "role": "农业个股",
       "price": 12.89,
-      "change_pct": -0.3093580819798851,
-      "open": 12.88,
-      "high": 13.13,
-      "low": 12.88
+      "change_pct": 0.0,
+      "open": 0.0,
+      "high": 0.0,
+      "low": 0.0
     },
     "sz159587": {
       "name": "粮食ETF",
       "position": 10500,
       "role": "农业Beta",
       "price": 1.017,
-      "change_pct": -0.9737098344693291,
-      "open": 1.026,
-      "high": 1.041,
-      "low": 1.015
+      "change_pct": 0.0,
+      "open": 0.0,
+      "high": 0.0,
+      "low": 0.0
     },
     "hk01378": {
       "name": "中国宏桥",
