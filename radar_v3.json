@@ -1,10 +1,10 @@
 {
-  "update_time": "2026-12-08 14:04:03",
-  "source_updated_at": "2026-12-08 14:03:30",
+  "update_time": "2026-12-08 14:05:02",
+  "source_updated_at": "2026-12-08 14:04:31",
   "stocks": {
     "sz000426": {
       "name": "兴业银锡",
-      "price": 21.77,
+      "price": 21.8,
       "score": 86,
       "signal": "T_SELL",
       "drivers": [
@@ -53,7 +53,7 @@
     },
     "sz002202": {
       "name": "金风科技",
-      "price": 13.32,
+      "price": 13.33,
       "score": 65,
       "signal": "T_SELL",
       "drivers": [
