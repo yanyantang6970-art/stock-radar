@@ -1,6 +1,6 @@
 {
-  "update_time": "2026-12-08 15:47:56",
-  "source_updated_at": "2026-12-08 15:42:35",
+  "update_time": "2026-12-08 16:01:29",
+  "source_updated_at": "2026-12-08 15:55:57",
   "stocks": {
     "sz000426": {
       "name": "兴业银锡",
@@ -97,7 +97,7 @@
     },
     "hk01378": {
       "name": "中国宏桥",
-      "price": 17.35,
+      "price": 17.31,
       "score": 64,
       "signal": "HOLD",
       "drivers": [
