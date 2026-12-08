@@ -1,7 +1,7 @@
 {
-  "update_time": "2026-12-08 15:23:15",
-  "source_updated_at": "2026-12-08 15:22:56",
-  "signal_updated_at": "2026-12-08 15:23:15",
+  "update_time": "2026-12-08 15:28:54",
+  "source_updated_at": "2026-12-08 15:23:26",
+  "signal_updated_at": "2026-12-08 15:28:54",
   "stocks": {
     "000426": {
       "name": "兴业银锡",
@@ -110,7 +110,7 @@
         "amount": 0
       },
       "reason": [
-        "震荡",
+        "短线强势",
         "aluminum周期支持"
       ]
     }
