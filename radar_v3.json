@@ -1,10 +1,10 @@
 {
-  "update_time": "2026-12-09 11:30:01",
-  "source_updated_at": "2026-12-09 11:29:41",
+  "update_time": "2026-12-09 11:35:02",
+  "source_updated_at": "2026-12-09 11:34:43",
   "stocks": {
     "sz000426": {
       "name": "兴业银锡",
-      "price": 21.56,
+      "price": 21.54,
       "score": 56,
       "signal": "T_BUY",
       "drivers": [
