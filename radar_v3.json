@@ -1,10 +1,10 @@
 {
-  "update_time": "2026-12-15 15:00:09",
-  "source_updated_at": "2026-12-15 14:59:40",
+  "update_time": "2026-12-15 15:05:08",
+  "source_updated_at": "2026-12-15 15:04:46",
   "stocks": {
     "sz000426": {
       "name": "兴业银锡",
-      "price": 21.45,
+      "price": 21.46,
       "score": 71,
       "signal": "HOLD",
       "drivers": [
@@ -22,7 +22,7 @@
     },
     "sh603993": {
       "name": "洛阳钼业",
-      "price": 12.34,
+      "price": 12.35,
       "score": 62,
       "signal": "HOLD",
       "drivers": [
@@ -68,7 +68,7 @@
     },
     "sh600598": {
       "name": "北大荒",
-      "price": 13.55,
+      "price": 13.57,
       "score": 65,
       "signal": "HOLD",
       "drivers": [
