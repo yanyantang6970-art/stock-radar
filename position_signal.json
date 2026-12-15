@@ -1,7 +1,7 @@
 {
-  "update_time": "2026-12-15 10:40:12",
-  "source_updated_at": "2026-12-15 10:39:46",
-  "signal_updated_at": "2026-12-15 10:40:10",
+  "update_time": "2026-12-15 10:45:17",
+  "source_updated_at": "2026-12-15 10:44:55",
+  "signal_updated_at": "2026-12-15 10:45:14",
   "stocks": {
     "000426": {
       "name": "兴业银锡",
@@ -58,14 +58,14 @@
       "total": 1000,
       "core": 500,
       "t_position": 500,
-      "signal": "REDUCE",
-      "core_action": "核心仓减仓观察",
+      "signal": "HOLD",
+      "core_action": "保持核心仓",
       "t_action": {
         "type": "无机动仓动作",
         "amount": 0
       },
       "reason": [
-        "短线回调"
+        "震荡"
       ]
     },
     "600598": {
@@ -80,7 +80,7 @@
         "amount": 0
       },
       "reason": [
-        "短线强势"
+        "震荡"
       ]
     },
     "159587": {
