@@ -1,19 +1,19 @@
 {
-  "update_time": "2026-12-17 09:30:01",
-  "source_updated_at": "2026-12-17 09:29:40",
+  "update_time": "2026-12-17 09:35:01",
+  "source_updated_at": "2026-12-17 09:34:39",
   "stocks": {
     "sz000426": {
       "name": "兴业银锡",
-      "price": 21.74,
-      "score": 71,
-      "signal": "HOLD",
+      "price": 21.99,
+      "score": 86,
+      "signal": "T_SELL",
       "drivers": [
         "白银周期",
         "锡资源",
         "贵金属周期"
       ],
       "reasons": [
-        "震荡",
+        "短线强势",
         "silver周期支持",
         "gold周期支持",
         "核心仓"
@@ -38,7 +38,7 @@
     },
     "sh601600": {
       "name": "中国铝业",
-      "price": 7.77,
+      "price": 7.78,
       "score": 66,
       "signal": "HOLD",
       "drivers": [
@@ -68,7 +68,7 @@
     },
     "sh600598": {
       "name": "北大荒",
-      "price": 13.37,
+      "price": 13.39,
       "score": 50,
       "signal": "HOLD",
       "drivers": [
@@ -83,7 +83,7 @@
     },
     "sz159587": {
       "name": "粮食ETF",
-      "price": 1.05,
+      "price": 1.049,
       "score": 50,
       "signal": "HOLD",
       "drivers": [
