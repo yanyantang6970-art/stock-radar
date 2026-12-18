@@ -1,52 +1,52 @@
 {
-  "updated_at": "2026-12-18 10:27:22",
+  "updated_at": "2026-12-18 10:31:52",
   "stocks": {
     "sz000426": {
       "name": "兴业银锡",
       "position": 5000,
       "role": "4000核心 + 1000机动",
-      "price": 21.87,
-      "change_pct": -0.9062075215224255,
+      "price": 21.82,
+      "change_pct": -1.1327594019030358,
       "open": 22.17,
       "high": 22.36,
-      "low": 21.86
+      "low": 21.78
     },
     "sh603993": {
       "name": "洛阳钼业",
       "position": 6600,
       "role": "观察仓",
-      "price": 12.55,
-      "change_pct": 0.40000000000000563,
+      "price": 12.5,
+      "change_pct": 0.0,
       "open": 12.57,
       "high": 12.7,
-      "low": 12.52
+      "low": 12.5
     },
     "sh601600": {
       "name": "中国铝业",
       "position": 10300,
       "role": "观察仓",
-      "price": 7.78,
-      "change_pct": 0.0,
+      "price": 7.76,
+      "change_pct": -0.2570694087403658,
       "open": 7.79,
       "high": 7.83,
-      "low": 7.76
+      "low": 7.75
     },
     "sz002202": {
       "name": "金风科技",
       "position": 1000,
       "role": "500观察 + 500机动",
-      "price": 13.27,
-      "change_pct": 0.0,
+      "price": 13.25,
+      "change_pct": -0.15071590052750244,
       "open": 13.38,
       "high": 13.49,
-      "low": 13.25
+      "low": 13.24
     },
     "sh600598": {
       "name": "北大荒",
       "position": 1400,
       "role": "农业个股",
-      "price": 13.37,
-      "change_pct": 0.677710843373493,
+      "price": 13.4,
+      "change_pct": 0.9036144578313329,
       "open": 13.29,
       "high": 13.49,
       "low": 13.26
@@ -55,8 +55,8 @@
       "name": "粮食ETF",
       "position": 10500,
       "role": "农业Beta",
-      "price": 1.051,
-      "change_pct": 0.5741626794258379,
+      "price": 1.05,
+      "change_pct": 0.4784688995215422,
       "open": 1.043,
       "high": 1.056,
       "low": 1.043
@@ -65,11 +65,11 @@
       "name": "中国宏桥",
       "position": 1500,
       "role": "港股铝",
-      "price": 17.13,
-      "change_pct": -0.4069767441860482,
+      "price": 17.11,
+      "change_pct": -0.5232558139534876,
       "open": 17.4,
       "high": 17.47,
-      "low": 17.13
+      "low": 17.11
     }
   }
 }
