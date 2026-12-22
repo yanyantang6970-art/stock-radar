@@ -1,12 +1,12 @@
 {
-  "update_time": "2026-12-22 14:46:31",
-  "source_updated_at": "2026-12-22 14:45:49",
+  "update_time": "2026-12-22 16:05:30",
+  "source_updated_at": "2026-12-22 16:05:15",
   "stocks": {
     "sz000426": {
       "name": "兴业银锡",
-      "price": 20.98,
+      "price": 20.95,
       "score": 56,
-      "signal": "HOLD",
+      "signal": "T_BUY",
       "drivers": [
         "白银周期",
         "锡资源",
@@ -22,7 +22,7 @@
     },
     "sh603993": {
       "name": "洛阳钼业",
-      "price": 12.56,
+      "price": 12.55,
       "score": 62,
       "signal": "HOLD",
       "drivers": [
@@ -53,16 +53,16 @@
     },
     "sz002202": {
       "name": "金风科技",
-      "price": 13.26,
-      "score": 50,
-      "signal": "HOLD",
+      "price": 13.25,
+      "score": 35,
+      "signal": "REDUCE",
       "drivers": [
         "风电",
         "绿色能源",
         "商业航天主题"
       ],
       "reasons": [
-        "震荡"
+        "短线回调"
       ],
       "role": "500观察 + 500机动"
     },
@@ -97,7 +97,7 @@
     },
     "hk01378": {
       "name": "中国宏桥",
-      "price": 17.19,
+      "price": 17.1,
       "score": 64,
       "signal": "HOLD",
       "drivers": [
