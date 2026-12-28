@@ -1,65 +1,65 @@
 {
-  "updated_at": "2026-12-28 09:29:37",
+  "updated_at": "2026-12-28 09:34:40",
   "stocks": {
     "sz000426": {
       "name": "兴业银锡",
       "position": 5000,
       "role": "4000核心 + 1000机动",
-      "price": 20.42,
-      "change_pct": -0.5842259006815844,
+      "price": 20.48,
+      "change_pct": -0.2921129503407922,
       "open": 20.42,
-      "high": 20.42,
-      "low": 20.42
+      "high": 20.5,
+      "low": 20.26
     },
     "sh603993": {
       "name": "洛阳钼业",
       "position": 6600,
       "role": "观察仓",
-      "price": 12.3,
-      "change_pct": 0.0,
+      "price": 12.42,
+      "change_pct": 0.9756097560975545,
       "open": 12.3,
-      "high": 12.3,
-      "low": 12.3
+      "high": 12.43,
+      "low": 12.21
     },
     "sh601600": {
       "name": "中国铝业",
       "position": 10300,
       "role": "观察仓",
-      "price": 7.47,
-      "change_pct": -0.4000000000000033,
+      "price": 7.54,
+      "change_pct": 0.5333333333333339,
       "open": 7.47,
-      "high": 7.47,
-      "low": 7.47
+      "high": 7.55,
+      "low": 7.45
     },
     "sz002202": {
       "name": "金风科技",
       "position": 1000,
       "role": "500观察 + 500机动",
-      "price": 12.68,
-      "change_pct": 0.0,
+      "price": 12.65,
+      "change_pct": -0.2365930599369035,
       "open": 12.68,
-      "high": 12.68,
-      "low": 12.68
+      "high": 12.73,
+      "low": 12.58
     },
     "sh600598": {
       "name": "北大荒",
       "position": 1400,
       "role": "农业个股",
-      "price": 13.35,
-      "change_pct": -0.5216095380029827,
+      "price": 13.74,
+      "change_pct": 2.384500745156485,
       "open": 13.35,
-      "high": 13.35,
+      "high": 13.75,
       "low": 13.35
     },
     "sz159587": {
       "name": "粮食ETF",
       "position": 10500,
       "role": "农业Beta",
-      "price": 1.01,
-      "change_pct": -0.49261083743841316,
+      "price": 1.015,
+      "change_pct": 0.0,
       "open": 1.01,
-      "high": 1.01,
-      "low": 1.01
+      "high": 1.016,
+      "low": 1.008
     },
     "hk01378": {
       "name": "中国宏桥",
