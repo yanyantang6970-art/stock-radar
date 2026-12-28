@@ -1,12 +1,12 @@
 {
-  "updated_at": "2026-12-28 09:14:32",
+  "updated_at": "2026-12-28 09:19:45",
   "stocks": {
     "sz000426": {
       "name": "兴业银锡",
       "position": 5000,
       "role": "4000核心 + 1000机动",
-      "price": 20.54,
-      "change_pct": 0.0,
+      "price": 20.75,
+      "change_pct": 1.0223953261927987,
       "open": 0.0,
       "high": 0.0,
       "low": 0.0
@@ -15,8 +15,8 @@
       "name": "洛阳钼业",
       "position": 6600,
       "role": "观察仓",
-      "price": 12.3,
-      "change_pct": 0.0,
+      "price": 12.31,
+      "change_pct": 0.08130081300812834,
       "open": 0.0,
       "high": 0.0,
       "low": 0.0
@@ -55,8 +55,8 @@
       "name": "粮食ETF",
       "position": 10500,
       "role": "农业Beta",
-      "price": 1.015,
-      "change_pct": 0.0,
+      "price": 1.011,
+      "change_pct": -0.3940886699507393,
       "open": 0.0,
       "high": 0.0,
       "low": 0.0
@@ -66,10 +66,10 @@
       "position": 1500,
       "role": "港股铝",
       "price": 17.05,
-      "change_pct": -2.404121350887225,
-      "open": 17.28,
-      "high": 17.34,
-      "low": 16.9
+      "change_pct": 0.0,
+      "open": 0.0,
+      "high": 0.0,
+      "low": 0.0
     }
   }
 }
