@@ -1,10 +1,10 @@
 {
-  "update_time": "2026-12-30 11:00:01",
-  "source_updated_at": "2026-12-30 10:59:52",
+  "update_time": "2026-12-30 11:40:00",
+  "source_updated_at": "2026-12-30 11:39:56",
   "stocks": {
     "sz000426": {
       "name": "兴业银锡",
-      "price": 19.64,
+      "price": 19.63,
       "score": 56,
       "signal": "HOLD",
       "drivers": [
@@ -22,7 +22,7 @@
     },
     "sh603993": {
       "name": "洛阳钼业",
-      "price": 12.01,
+      "price": 11.99,
       "score": 62,
       "signal": "HOLD",
       "drivers": [
@@ -38,7 +38,7 @@
     },
     "sh601600": {
       "name": "中国铝业",
-      "price": 7.46,
+      "price": 7.48,
       "score": 66,
       "signal": "HOLD",
       "drivers": [
@@ -53,7 +53,7 @@
     },
     "sz002202": {
       "name": "金风科技",
-      "price": 12.43,
+      "price": 12.44,
       "score": 35,
       "signal": "REDUCE",
       "drivers": [
@@ -68,7 +68,7 @@
     },
     "sh600598": {
       "name": "北大荒",
-      "price": 14.44,
+      "price": 14.61,
       "score": 65,
       "signal": "HOLD",
       "drivers": [
@@ -97,15 +97,15 @@
     },
     "hk01378": {
       "name": "中国宏桥",
-      "price": 16.66,
-      "score": 64,
+      "price": 16.82,
+      "score": 79,
       "signal": "HOLD",
       "drivers": [
         "铝价",
         "港股资源周期"
       ],
       "reasons": [
-        "震荡",
+        "短线强势",
         "aluminum周期支持"
       ],
       "role": "港股铝"
