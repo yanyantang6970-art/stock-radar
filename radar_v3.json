@@ -1,11 +1,11 @@
 {
-  "update_time": "2026-12-30 09:50:01",
-  "source_updated_at": "2026-12-30 09:49:42",
+  "update_time": "2026-12-30 09:55:01",
+  "source_updated_at": "2026-12-30 09:54:57",
   "stocks": {
     "sz000426": {
       "name": "兴业银锡",
-      "price": 19.72,
-      "score": 71,
+      "price": 19.69,
+      "score": 56,
       "signal": "HOLD",
       "drivers": [
         "白银周期",
@@ -13,7 +13,7 @@
         "贵金属周期"
       ],
       "reasons": [
-        "震荡",
+        "短线回调",
         "silver周期支持",
         "gold周期支持",
         "核心仓"
@@ -22,7 +22,7 @@
     },
     "sh603993": {
       "name": "洛阳钼业",
-      "price": 12.03,
+      "price": 12.01,
       "score": 62,
       "signal": "HOLD",
       "drivers": [
@@ -38,7 +38,7 @@
     },
     "sh601600": {
       "name": "中国铝业",
-      "price": 7.52,
+      "price": 7.51,
       "score": 66,
       "signal": "HOLD",
       "drivers": [
@@ -53,7 +53,7 @@
     },
     "sz002202": {
       "name": "金风科技",
-      "price": 12.58,
+      "price": 12.55,
       "score": 50,
       "signal": "HOLD",
       "drivers": [
@@ -68,7 +68,7 @@
     },
     "sh600598": {
       "name": "北大荒",
-      "price": 14.58,
+      "price": 14.53,
       "score": 65,
       "signal": "HOLD",
       "drivers": [
@@ -83,7 +83,7 @@
     },
     "sz159587": {
       "name": "粮食ETF",
-      "price": 1.024,
+      "price": 1.021,
       "score": 50,
       "signal": "HOLD",
       "drivers": [
@@ -97,7 +97,7 @@
     },
     "hk01378": {
       "name": "中国宏桥",
-      "price": 16.5,
+      "price": 16.54,
       "score": 64,
       "signal": "HOLD",
       "drivers": [
